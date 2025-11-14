@@ -1,5 +1,3 @@
-# Architecture Overview
-
 This document describes the high-level architecture of the Stellar Burgers frontend application, including the technology stack, project structure, state management, and build/deployment setup.
 
 
