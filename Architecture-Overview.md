@@ -2,7 +2,6 @@
 
 This document describes the high-level architecture of the Stellar Burgers frontend application, including the technology stack, project structure, state management, and build/deployment setup.
 
----
 
 ## Tech Stack
 
@@ -24,7 +23,6 @@ Key config files:
 - `cypress.config.ts` – Cypress E2E configuration
 - `package.json` – dependencies, scripts, tooling
 
----
 
 ## Folder Structure
 
@@ -63,7 +61,6 @@ Only the relevant top-level folders are listed here (implementation-focused, not
 - `node_modules/`, `coverage/`, and `dist/` are generated or dependency folders and are not part of the authored source, but `coverage/` and `reports/` are used as CI artifacts.
 - `dist/` is the build output that gets deployed to GitHub Pages.
 
----
 
 ## State Management
 
@@ -83,7 +80,6 @@ Typical data flow:
 
 This approach keeps business logic centralized, makes state predictable, and improves testability.
 
----
 
 ## Build & Deploy Setup
 
@@ -104,9 +100,9 @@ Build command (example):
 npm run build
 # or
 yarn build
+```
 
 This produces an optimized production build in the dist/ directory.
-------
 
 ## Deployment
 
