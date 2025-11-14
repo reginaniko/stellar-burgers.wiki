@@ -1,7 +1,5 @@
 # Navigation
 
-- [[Home]]
-
 ## [[Architecture Overview]]
   - Tech stack
   - Folder structure
@@ -19,20 +17,18 @@
   - Reporting
   - Running tests
 
-## CI/CD
-- [[CI/CD Pipeline]]
+## [[CI/CD Pipeline]]
   - Jest workflow
   - Coverage workflow
   - Branching strategy
   - GitHub Pages deployment
   - Status checks
 
-## Roadmap
-- [[Project Roadmap]]
+## [[Project Roadmap]]
   - Planned features
   - Automation expansion
   - Refactoring areas
   - Future improvements
 
-## Development Workflow
-- [[Workflow and Conventions]]
+## [[Development Workflow and Conventions]]
+
