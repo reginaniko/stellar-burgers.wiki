@@ -1,4 +1,4 @@
- Tech stack
-   - Folder structure
-   - State management (Redux)
-   - Build & Deploy Architecture (Webpack + GitHub Pages)
+[[Tech stack]]
+[[Folder structure]]
+[[State management]]
+[[Build & Deploy Architecture (Webpack + GitHub Pages)]]
