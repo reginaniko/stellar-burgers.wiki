@@ -102,7 +102,7 @@ yarn build
 
 This produces an optimized production build in the dist/ directory.
 
-## Deployment
+### Deployment
 
 Deployment is performed via **GitHub Actions** and **GitHub Pages**.
 
