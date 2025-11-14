@@ -5,6 +5,12 @@
   - [[Architecture Overview#folder-structure]]
   - [[Architecture Overview#state-management]]
   - [[Architecture Overview#build--deploy-setup]]
+<ul>
+  <li><a href="/reginaniko/stellar-burgers/wiki/Architecture-Overview#tech-stack">Tech Stack</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/Architecture-Overview#folder-structure">Folder Structure</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/Architecture-Overview#state-management">State Management</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/Architecture-Overview#build--deploy-setup">Build &amp; Deploy Setup</a></li>
+</ul>
 
 ## [[Testing Strategy]]
   - Test levels
