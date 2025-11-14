@@ -41,6 +41,5 @@
   <li><a href="/reginaniko/stellar-burgers/wiki/Development-Workflow#required-status-checks">Required Status Checks</a></li>
   <li><a href="/reginaniko/stellar-burgers/wiki/Development-Workflow#local-development">Local Development</a></li>
   <li><a href="/reginaniko/stellar-burgers/wiki/Development-Workflow#versioning">Versioning</a></li>
-  <li><a href="/reginaniko/stellar-burgers/wiki/Development-Workflow#summary">Summary</a></li>
 </ul>
 
