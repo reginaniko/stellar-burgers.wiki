@@ -1,10 +1,10 @@
 # Navigation
 
 ## [[Architecture Overview]]
-  - [[Architecture Overview#tech-stack|Tech Stack]]
-  - [[Architecture Overview#folder-structure|Folder Structure]]
-  - [[Architecture Overview#state-management|State Management]]
-  - [[Architecture Overview#build--deploy-setup|Build & Deploy Setup]]
+  - [[Architecture Overview#tech-stack]]
+  - [[Architecture Overview#folder-structure]]
+  - [[Architecture Overview#state-management]]
+  - [[Architecture Overview#build--deploy-setup]]
 
 ## [[Testing Strategy]]
   - Test levels
