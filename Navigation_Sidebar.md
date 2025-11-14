@@ -1,7 +1,7 @@
 # Navigation
 
 ## [[Architecture Overview]]
-  - [[Architecture Overview#tech-stack]]
+  - [[Architecture Overview#tech-stack|Tech Stack]]
   - [[Architecture Overview#folder-structure]]
   - [[Architecture Overview#state-management]]
   - [[Architecture Overview#build--deploy-setup]]
