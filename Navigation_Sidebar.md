@@ -32,14 +32,14 @@
   - Refactoring areas
   - Future improvements
 
-## [[Development Workflow and Conventions]]
+## [[Development Workflow & Conventions]]
 <ul>
-  <li><a href="/reginaniko/stellar-burgers/wiki/Development-Workflow#branch-strategy">Branch Strategy</a></li>
-  <li><a href="/reginaniko/stellar-burgers/wiki/Development-Workflow#branch-naming-convention">Branch Naming Convention</a></li>
-  <li><a href="/reginaniko/stellar-burgers/wiki/Development-Workflow#commit-message-convention">Commit Message Convention</a></li>
-  <li><a href="/reginaniko/stellar-burgers/wiki/Development-Workflow#pull-requests">Pull Requests</a></li>
-  <li><a href="/reginaniko/stellar-burgers/wiki/Development-Workflow#required-status-checks">Required Status Checks</a></li>
-  <li><a href="/reginaniko/stellar-burgers/wiki/Development-Workflow#local-development">Local Development</a></li>
-  <li><a href="/reginaniko/stellar-burgers/wiki/Development-Workflow#versioning">Versioning</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/Development-Workflow-&-Conventions#branch-strategy">Branch Strategy</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/Development-Workflow-&-Conventions#branch-naming-convention">Branch Naming Convention</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/Development-Workflow-&-Conventions#commit-message-convention">Commit Message Convention</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/Development-Workflow-&-Conventions#pull-requests">Pull Requests</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/Development-Workflow-&-Conventions#required-status-checks">Required Status Checks</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/Development-Workflow-&-Conventions#local-development">Local Development</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/Development-Workflow-&-Conventions#versioning">Versioning</a></li>
 </ul>
 
