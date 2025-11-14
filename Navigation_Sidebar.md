@@ -1,10 +1,6 @@
 # Navigation
 
 ## [[Architecture Overview]]
-  - [[Architecture Overview#tech-stack|Tech Stack]]
-  - [[Architecture Overview#folder-structure]]
-  - [[Architecture Overview#state-management]]
-  - [[Architecture Overview#build--deploy-setup]]
 <ul>
   <li><a href="/reginaniko/stellar-burgers/wiki/Architecture-Overview#tech-stack">Tech Stack</a></li>
   <li><a href="/reginaniko/stellar-burgers/wiki/Architecture-Overview#folder-structure">Folder Structure</a></li>
