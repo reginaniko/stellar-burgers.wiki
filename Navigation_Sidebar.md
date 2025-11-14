@@ -9,7 +9,7 @@
   - State management
   - Build & deploy setup
 
--## [[Testing Strategy]]
+## [[Testing Strategy]]
   - Test levels
   - Unit tests
   - Integration tests
