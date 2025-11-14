@@ -2,8 +2,7 @@
 
 - [[Home]]
 
-## Architecture
-- [[Architecture Overview]]
+## [[Architecture Overview]]
   - Tech stack
   - Folder structure
   - State management
