@@ -7,10 +7,10 @@ Use the links below to navigate the main sections.
 
 ## 📘 Documentation
 
-- [[Architecture Overview|Architecture]]
-- [[Testing Strategy|Testing]]
-- [[CI/CD Pipeline|CI/CD]]
-- [[Project Roadmap|Roadmap]]
+- [[Architecture Overview|Architecture Overview]]
+- [[Testing Strategy|Testing Strategy]]
+- [[CI/CD Pipeline|CI/CD Pipeline]]
+- [[Project Roadmap|Project Roadmap]]
 - [[Development Workflow & Conventions|Development Workflow & Conventions]]
 
 
