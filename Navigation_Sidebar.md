@@ -26,12 +26,6 @@
   - GitHub Pages deployment
   - Status checks
 
-## [[Project Roadmap]]
-  - Planned features
-  - Automation expansion
-  - Refactoring areas
-  - Future improvements
-
 ## [[Development Workflow & Conventions]]
 <ul>
   <li><a href="/reginaniko/stellar-burgers/wiki/Development-Workflow-&-Conventions#branch-strategy">Branch Strategy</a></li>
@@ -43,3 +37,8 @@
   <li><a href="/reginaniko/stellar-burgers/wiki/Development-Workflow-&-Conventions#versioning">Versioning</a></li>
 </ul>
 
+## [[Project Roadmap]]
+  - Planned features
+  - Automation expansion
+  - Refactoring areas
+  - Future improvements
