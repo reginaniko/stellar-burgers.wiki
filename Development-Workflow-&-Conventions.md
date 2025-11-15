@@ -20,7 +20,7 @@ Short-lived feature branches are created for all work and removed after merging.
 ## Branch Naming Convention
 
 Branches follow a structured format:
-`<type>-SB-###-short-description`
+`<type>/SB-###-short-description`
 
 Where:
 
@@ -41,12 +41,12 @@ Where:
 | `chore` | Maintenance, tooling updates |
 
 ### Examples
-* `feat-SB-012-add-order-history`
-* `fix-SB-034-fix-login-validation`
-* `refactor-SB-021-improve-constructor-logic`
-* `docs-SB-045-update-readme`
-* `test-infra-SB-033-setup-jest-report`
-* `cicd-SB-008-update-pages-workflow`
+* `feat/SB-012-add-order-history`
+* `fix/SB-034-fix-login-validation`
+* `refactor/SB-021-improve-constructor-logic`
+* `docs/SB-045-update-readme`
+* `test-infra/SB-033-setup-jest-report`
+* `cicd/SB-008-update-pages-workflow`
 
 ## Commit Message Convention
 
