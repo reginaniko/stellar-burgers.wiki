@@ -9,15 +9,6 @@
 </ul>
 
 ## [[Testing Strategy & Documentation]]
-  - Test levels
-  - Unit tests
-  - Integration tests
-  - E2E tests
-  - UI automation
-  - API automation
-  - Conventions
-  - Reporting
-  - Running tests
 <ul> 
 <li><a href="/reginaniko/stellar-burgers/wiki/Testing-Strategy-&-Documentation#testing-overview">Testing Overview</a></li>
 <li><a href="/reginaniko/stellar-burgers/wiki/Testing-Strategy-&-Documentation#test-pyramid--coverage">Test Pyramid &amp; Coverage</a></li>
