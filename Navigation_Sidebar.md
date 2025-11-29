@@ -8,7 +8,7 @@
   <li><a href="/reginaniko/stellar-burgers/wiki/Architecture-Overview#build--deploy-setup">Build &amp; Deploy Setup</a></li>
 </ul>
 
-## [[Testing Strategy]]
+## [[Testing Strategy & Documentation]]
   - Test levels
   - Unit tests
   - Integration tests
