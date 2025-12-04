@@ -69,7 +69,7 @@ Selenium is used in this project to validate critical user flows in real browser
 All test cases are documented in detail on the dedicated page:
 [UI Test Cases (Selenium)](/reginaniko/stellar-burgers/wiki/UI-Test-Cases)
 
-## Selenium Test Cases
+### Selenium Test Cases
 
 The Selenium suite focuses on:
 
