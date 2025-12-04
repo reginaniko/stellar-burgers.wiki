@@ -40,10 +40,10 @@
   <li><a href="/reginaniko/stellar-burgers/wiki/CI-CD-Pipeline-&-Reporting#4-allure-reporting">Allure Reporting</a></li>
   <li><a href="/reginaniko/stellar-burgers/wiki/CI-CD-Pipeline-&-Reporting#5-frontend-deployment-github-pages">Frontend Deployment (GitHub Pages)</a></li>
 </ul>
-  <li><a href="/reginaniko/stellar-burgers/wiki/CI-CD-Pipeline-&-Reporting#Branching-&-Status-Checks">Branching & Status Checks</a></li>
-  <li><a href="/reginaniko/stellar-burgers/wiki/CI-CD-Pipeline-&-Reporting#Artifact-Management">Artifact Management</a></li>
-  <li><a href="/reginaniko/stellar-burgers/wiki/CI-CD-Pipeline-&-Reporting#Release-Readiness">Release Readiness</a></li>
-  <li><a href="/reginaniko/stellar-burgers/wiki/CI-CD-Pipeline-&-Reporting#Summary">Summary</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/CI-CD-Pipeline-&-Reporting#branching--status-checks">Branching & Status Checks</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/CI-CD-Pipeline-&-Reporting#artifact-management">Artifact Management</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/CI-CD-Pipeline-&-Reporting#release-readiness">Release Readiness</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/CI-CD-Pipeline-&-Reporting#summary">Summary</a></li>
 </ul>
 
 ## [[Development Workflow & Conventions]]
