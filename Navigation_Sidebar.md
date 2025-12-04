@@ -34,7 +34,7 @@
   <li><a href="/reginaniko/stellar-burgers/wiki/CI/CD-Pipeline-&-Reporting#Overview">Overview</a></li>
   <li><a href="/reginaniko/stellar-burgers/wiki/CD-Pipeline-&-Reporting#Workflows">Workflows</a></li>
 <ul>
-  <li><a href="/reginaniko/stellar-burgers/wiki/Test-Cases#UI-Test-Cases-Selenium-WebDriver">UI Test Cases (Selenium WebDriver)</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/CD-Pipeline-&-Reporting#Unit-Tests-&-Coverage-Jest">Unit Tests & Coverage (Jest)</a></li>
   <li><a href="/reginaniko/stellar-burgers/wiki/Test-Cases#E2E-Test-Cases-Cypress">E2E Test Cases (Cypress)</a></li>
   <li><a href="/reginaniko/stellar-burgers/wiki/Test-Cases#API-Test-Cases-REST-Assured">API Test Cases (REST Assured)</a></li>
 </ul>
