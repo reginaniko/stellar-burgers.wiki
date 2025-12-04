@@ -51,10 +51,15 @@
 
 ## [[Project Roadmap]]
 <ul>
-  <li><a href="/reginaniko/stellar-burgers/wiki/Architecture-Overview#tech-stack">Tech Stack</a></li>
-  <li><a href="/reginaniko/stellar-burgers/wiki/Architecture-Overview#folder-structure">Folder Structure</a></li>
-  <li><a href="/reginaniko/stellar-burgers/wiki/Architecture-Overview#state-management">State Management</a></li>
-  <li><a href="/reginaniko/stellar-burgers/wiki/Architecture-Overview#build--deploy-setup">Build &amp; Deploy Setup</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/Project-Roadmap#completed-work">Completed Work</a></li>
+<ul>
+  <li><a href="/reginaniko/stellar-burgers/wiki/Project-Roadmap#core-application">Core Application</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/Project-Roadmap#testing--qa">Testing & QA</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/Project-Roadmap#cicd--tooling">CI/CD & Tooling</a></li>
+</ul>
+  <li><a href="/reginaniko/stellar-burgers/wiki/Project-Roadmap#current-focus-active-work">Current Focus (Active Work)</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/Project-Roadmap#short-term-plan-next-13-months">Short-Term Plan (Next 1–3 Months)</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/Project-Roadmap#-long-term-vision-future-enhancements">Long-Term Vision (Future Enhancements)</a></li>
 </ul>
 
 ## [[Architecture Overview]]
