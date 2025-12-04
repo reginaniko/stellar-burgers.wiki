@@ -18,6 +18,13 @@
 <li><a href="/reginaniko/stellar-burgers/wiki/Testing-Strategy-&-Documentation#smoke--regression-suites">Smoke &amp; Regression Suites</a></li> </ul> <li><a href="/reginaniko/stellar-burgers/wiki/Testing-Strategy-&-Documentation#e2e-tests-cypress">E2E Tests (Cypress)</a></li> <ul> <li><a href="/reginaniko/stellar-burgers/wiki/Testing-Strategy-&-Documentation#cypress-test-cases">Cypress Test Cases</a></li> <li><a href="/reginaniko/stellar-burgers/wiki/Testing-Strategy-&-Documentation#mocking--intercepts">Mocking &amp; Intercepts</a></li> <li><a href="/reginaniko/stellar-burgers/wiki/Testing-Strategy-&-Documentation#fixtures--test-data">Fixtures &amp; Test Data</a></li> </ul> <li><a href="/reginaniko/stellar-burgers/wiki/Testing-Strategy-&-Documentation#api-tests-rest-assured">API Tests (REST Assured)</a></li> <ul> <li><a href="/reginaniko/stellar-burgers/wiki/Testing-Strategy-&-Documentation#api-test-cases">API Test Cases</a></li> <li><a href="/reginaniko/stellar-burgers/wiki/Testing-Strategy-&-Documentation#api-contracts--schema-validation">API Contracts &amp; Schema Validation</a></li> </ul> <li><a href="/reginaniko/stellar-burgers/wiki/Testing-Strategy-&-Documentation#unit--component-tests-jest">Unit &amp; Component Tests (Jest)</a></li> <ul> <li><a href="/reginaniko/stellar-burgers/wiki/Testing-Strategy-&-Documentation#jest-coverage">Jest Coverage</a></li> <li><a href="/reginaniko/stellar-burgers/wiki/Testing-Strategy-&-Documentation#key-components-tested">Key Components Tested</a></li> </ul> <li><a href="/reginaniko/stellar-burgers/wiki/Testing-Strategy-&-Documentation#ci-cd--reporting">CI/CD &amp; Reporting</a></li> <ul> <li><a href="/reginaniko/stellar-burgers/wiki/Testing-Strategy-&-Documentation#github-actions-pipelines">GitHub Actions Pipelines</a></li> <li><a href="/reginaniko/stellar-burgers/wiki/Testing-Strategy-&-Documentation#allure-reporting">Allure Reporting</a></li> </ul> <li><a href="/reginaniko/stellar-burgers/wiki/Testing-Strategy-&-Documentation#test-data-strategy">Test Data Strategy</a></li> <li><a href="/reginaniko/stellar-burgers/wiki/Testing-Strategy-&-Documentation#environments--configuration">Environments &amp; Configuration</a></li> <li><a href="/reginaniko/stellar-burgers/wiki/Testing-Strategy-&-Documentation#quality-gates--release-readiness">Quality Gates &amp; Release Readiness</a></li> 
 </ul>
 
+## [[Test Cases]]
+<ul>
+  <li><a href="/reginaniko/stellar-burgers/wiki/UI-Test-Cases">UI Test Cases (Selenium)</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/Cypress-Test-Cases">E2E Test Cases (Cypress)</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/API-Test-Cases">API Test Cases (REST Assured)</a></li>
+</ul>
+
 ## [[CI/CD Pipeline]]
   - Jest workflow
   - Coverage workflow
