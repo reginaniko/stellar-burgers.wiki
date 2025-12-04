@@ -1,197 +1,165 @@
 ## UI Test Cases (Selenium WebDriver)
 
 This page contains all Selenium UI test cases, organized by suite.
-Each case includes: Test Case ID, Purpose, and expected outcome.
+Each test has a status field you can update:
 
-Status: ❌ Not implemented
-Status: 🟧 Partial
-Status: ✅ Implemented
+- ❌ **Not implemented**
+- 🟧 **Partial**
+- ✅ **Implemented**
 
-1. Smoke Suite
+***
 
-> S1 — Home Page Loads
+### **1. Smoke Suite**
 
-> * Main sections visible: buns, mains, sauces
-> * Header navigation visible
+**S1 — Home Page Loads**
 
-> Status: ❌
+**Steps:**
+* Visit main page
+* Verify buns/mains/sauces sections are visible
+* Verify header navigation exists
 
-> S2 — Navigation Works (Header)
+**Expected:** Page loads successfully with key UI elements present  
+**Status:** ❌
 
-> * Feed opens
-> * Profile (logged out) redirects to login
-> * Logo returns home
+**S2 — Navigation Works (Header)**
 
-> Status: ❌
+**Steps:**
+* Click “Feed” → feed page
+* Click “Profile” logged-out → login page
+* Click logo → returns home
 
-> S3 — Ingredient Modal Opens/Closes
+**Expected:** Navigation behaves correctly  
+**Status:** ❌
 
-> * Modal opens with correct content
-> * Closes by X & overlay
+**S3 — Ingredient Modal Opens/Closes**
 
-> Status: ❌
+**Steps:**
+* Click ingredient card → modal opens
+* Close with X and overlay
 
-2. Authentication Suite
+**Expected:** Modal opens and closes properly  
+**Status:** ❌
 
-A1 — Sign Up (Happy Path)
+***
 
-* Register new user
-* Redirect to profile/home
-* Profile email matches
+### **2. Authentication Suite**
 
-Status: ✅
+**A1 — Sign Up (Happy Path)**  
+**Expected:** User registered, redirected to profile/home  
+**Status:** ✅
 
-A2 — Login via Home Button
+**A2 — Login via Home Button**  
+**Expected:** Successful login → profile page  
+**Status:** ✅
 
-* “Log in to account” → login → profile
+**A3 — Login via Header Profile Button**  
+**Expected:** Redirects to login, then logs in → profile  
+**Status:** ✅
 
-Status: ✅
+**A4 — Login via Sign-Up Page Link**  
+**Expected:** Login flow works from registration link  
+**Status:** ❌
 
-A3 — Login via Header Profile Button
+**A5 — Logout**  
+**Expected:** Redirect to login, protected routes blocked  
+**Status:** ❌
 
-* “Profile” (logged out) → login → profile
+**A6 — Negative Login (Wrong Password)**  
+**Expected:** Error message shown, stays on login page  
+**Status:** ❌
 
-Status: ✅
+***
 
-A4 — Login via Sign-Up Page Link
+### **3. Burger Constructor Suite**
 
-* Click “Log in” → login → profile
+**B1 — Add Ingredients (bun + mains + sauces)**  
+**Expected:** Items appear in constructor in correct positions  
+**Status:** ❌
 
-Status: ✅ 
 
-A5 — Logout
+**B2 — Remove Ingredient**  
+**Expected:** Ingredient removed, constructor updates  
+**Status:** ❌
 
-* Logout from profile page
-* Protected routes blocked
 
-Status: ✅ 
+**B3 — Reorder Ingredients**  
+**Expected:** Order changes after drag & drop / move  
+**Status:** ❌
 
-A6 — Negative Login (Wrong Password)
 
-* Error shown
-* URL unchanged
+**B4 — Place Order Without Bun**  
+**Expected:** Cannot proceed without bun  
+**Status:** ❌
 
-Status: ❌
+***
 
-3. Burger Constructor Suite
-B1 — Add Ingredients (bun + mains + sauces)
+### **4. Order Placement Suite**
 
-Items appear in correct slots
+**O1 — Guest User Redirect**  
+**Expected:** Guest → redirected to login when placing order  
+**Status:** ❌
 
-Constructor updates
 
-Status: ❌ (Cypress has it, Selenium doesn’t yet)
+**O2 — Authenticated User Order Flow**  
+**Expected:** Order modal appears with order number; constructor resets  
+**Status:** ❌
 
-B2 — Remove Ingredient
 
-Ingredient removed
+**O3 — Order Appears in Profile History**  
+**Expected:** Latest order displayed in user profile  
+**Status:** ❌
 
-Constructor updates
+***
 
-Status: ❌
+### **5. Orders Feed Suite**
 
-B3 — Reorder Ingredients
+**F1 — Feed Loads**  
+**Expected:** Orders list visible with totals  
+**Status:** ❌
 
-Drag & drop / move
 
-Sequence updates
+**F2 — Feed Order Details Modal**  
+**Expected:** Modal displays correct order details  
+**Status:** ❌
 
-Status: ❌
 
-B4 — Place Order Without Bun
+**F3 — Profile Order Details Modal**  
+**Expected:** Modal matches feed modal details  
+**Status:** ❌
 
-Validation prevents order
+***
 
-Status: ❌
+### **6. Profile Suite**
 
-4. Order Placement Suite
-O1 — Guest User Redirect
+**P1 — View Profile Data**  
+**Expected:** Prefilled email/name displayed  
+**Status:** ❌
 
-Add ingredients
 
-Click “Place order”
+**P2 — Edit Profile**  
+**Expected:** Edits persist after save and refresh  
+**Status:** ❌
 
-Redirect to login
 
-Status: ❌
+**P3 — Profile Field Validation**  
+**Expected:** Invalid inputs show validation errors  
+**Status:** ❌
 
-O2 — Authenticated User Order Flow
+***
 
-Login
+### **7. Routing & Authorization Suite**
 
-Build burger
+**R1 — Protected Route Redirects**  
+**Expected:** `/profile` when logged out → login  
+**Status:** ❌
 
-Place order
 
-Order number visible
+**R2 — Redirect Logged-In User From `/login`**  
+**Expected:** `/login` redirects to profile/home  
+**Status:** ❌
 
-Status: ❌
 
-O3 — Order Appears in Profile History
+**R3 — Session Persistence**  
+**Expected:** Refresh keeps user logged in  
+**Status:** ❌
 
-Place order
-
-Go to Profile → Orders
-
-Order visible
-
-Status: ❌
-
-5. Orders Feed Suite
-F1 — Feed Loads
-
-Feed displays orders + counters
-
-Status: ❌
-
-F2 — Feed Order Details Modal
-
-Modal shows ingredients, price, status
-
-Status: ❌
-
-F3 — Profile Order Details Modal
-
-Same info from profile order list
-
-Status: ❌
-
-6. Profile Suite
-P1 — View Profile Data
-
-Email + name prefilled
-
-Status: ❌
-
-P2 — Edit Profile
-
-Change data → save
-
-Refresh → persists
-
-Status: ❌
-
-P3 — Profile Field Validation
-
-Invalid email/password → errors shown
-
-Status: ❌
-
-7. Routing & Authorization Suite
-R1 — Protected Route Redirects
-
-/profile while logged out → login
-
-Status: ❌
-
-R2 — Logged-In User Cannot Access Login Page
-
-/login redirects to profile
-
-Status: ❌
-
-R3 — Session Persistence
-
-Refresh page → user stays logged in
-
-Status: ❌
