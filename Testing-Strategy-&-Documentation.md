@@ -2,7 +2,6 @@
 This document outlines **how Stellar Burgers is tested**, which tools are used at each layer, and how quality is ensured throughout development and CI/CD.  
 Detailed test cases live separately under **Test Cases**.
 
----
 
 ## Testing Overview
 
@@ -16,7 +15,6 @@ The testing approach follows modern QA engineering practices focused on:
 
 Each layer serves a distinct purpose while avoiding duplication.
 
----
 
 ## Test Pyramid & Coverage
 
@@ -29,7 +27,6 @@ The project follows a balanced test pyramid:
 
 This ensures fast execution, stability, and maintainability.
 
----
 
 ## UI Automation (Selenium)
 
@@ -44,7 +41,6 @@ Focus areas:
 
 Selenium is intentionally small, complementing broader Cypress coverage.
 
----
 
 ## E2E Tests (Cypress)
 
@@ -59,7 +55,6 @@ Cypress is used for **all primary interactive flows**:
 
 Most UI functional coverage lives here, where execution is fastest and most reliable.
 
----
 
 ## API Tests (REST Assured)
 
@@ -73,7 +68,6 @@ REST Assured validates backend correctness independently of the UI:
 
 API tests double as integration and contract checks.
 
----
 
 ## Unit & Component Tests (Jest)
 
@@ -86,7 +80,6 @@ Jest provides breadth across frontend logic:
 
 These tests support refactoring and catch regressions early.
 
----
 
 ## Test Data Strategy
 
@@ -100,7 +93,6 @@ All automated tests use **unique, isolated test data**:
 
 This ensures tests remain deterministic and environment-independent.
 
----
 
 ## Environments & Configuration
 
@@ -112,7 +104,6 @@ The test stack supports:
 - Environment variables for tokens & secrets  
 - Fixture-based fallback for unstable endpoints  
 
----
 
 ## Quality Gates & Release Readiness
 
