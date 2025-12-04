@@ -188,8 +188,6 @@ Each test has a status field you can update:
 **Expected:** All primary ingredient sections are visible  
 **Status:** ❌
 
-***
-
 **C2 — No Modal Visible on Initial Load**
 
 **Steps:**
@@ -212,8 +210,6 @@ Each test has a status field you can update:
 **Expected:** Ingredient details modal opens  
 **Status:** ✅
 
-***
-
 **C4 — Close Ingredient Modal via Close Button**
 
 **Steps:**
@@ -223,7 +219,6 @@ Each test has a status field you can update:
 **Expected:** Modal closes  
 **Status:** ✅
 
-***
 
 **C5 — Close Ingredient Modal via ESC Key**
 
@@ -250,7 +245,6 @@ Each test has a status field you can update:
 **Expected:** Ingredients appear correctly in constructor  
 **Status:** ✅
 
-***
 
 **C7 — Reorder Ingredients in Constructor**
 
@@ -262,7 +256,6 @@ Each test has a status field you can update:
 **Expected:** Constructor items reorder successfully  
 **Status:** ❌
 
-***
 
 **C8 — Remove Ingredient from Constructor**
 
@@ -274,7 +267,6 @@ Each test has a status field you can update:
 **Expected:** Ingredient removed from constructor  
 **Status:** ❌
 
-***
 
 **C9 — Constructor Price Recalculation**
 
@@ -304,7 +296,6 @@ Each test has a status field you can update:
 **Expected:** Order created and shown to user  
 **Status:** ✅
 
-***
 
 **C11 — Guest User Redirected to Login When Placing Order**
 
@@ -317,7 +308,6 @@ Each test has a status field you can update:
 **Expected:** Guest users cannot place an order  
 **Status:** ❌
 
-***
 
 **C12 — Order Error Handling**
 
@@ -345,7 +335,6 @@ Each test has a status field you can update:
 **Expected:** Login works normally  
 **Status:** ❌ (you simulate auth via cookies, not UI)
 
-***
 
 **C14 — Registration Through UI**
 
@@ -372,8 +361,6 @@ Each test has a status field you can update:
 **Expected:** Protected routes blocked for guests  
 **Status:** ❌
 
-***
-
 **C16 — Logged-In User Cannot Access Login Page**
 
 **Steps:**
@@ -383,8 +370,6 @@ Each test has a status field you can update:
 
 **Expected:** Authenticated users bypass login form  
 **Status:** ❌
-
-***
 
 **C17 — Session Persistence**
 
@@ -396,6 +381,5 @@ Each test has a status field you can update:
 **Expected:** Session persists across reload  
 **Status:** ❌
 
-***
 
 
