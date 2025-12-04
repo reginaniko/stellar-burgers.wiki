@@ -382,4 +382,346 @@ Each test has a status field you can update:
 **Status:** ❌
 
 
+## API Test Cases (REST Assured)
+
+This page contains all API test cases for the Stellar Burgers backend, organized by suite.  
+Each test has a status field you can update:
+
+- ❌ **Not implemented**
+- 🟧 **Partial**
+- ✅ **Implemented**
+
+***
+
+### **1. User Registration Suite**
+
+**UAPI1 — Register User (Happy Path)**  
+
+**Steps:**
+* Send `POST /api/auth/register` with valid name, email, password (`userRequest`)
+* Assert HTTP `200`
+* Assert `success == true`
+* Assert returned `user.email` and `user.name` match request
+* Assert `accessToken` and `refreshToken` are not null
+
+**Implemented in:** `CreateUserTests.testCreateUniqueUserIsSuccessful`  
+**Status:** ✅
+
+
+**UAPI2 — Register Duplicate User Returns Error**  
+
+**Steps:**
+* Create user via `POST /api/auth/register`
+* Attempt to register same user again with identical payload
+* Assert HTTP `403`
+* Assert `success == false`
+* Assert message: `"User already exists"`
+
+**Implemented in:** `CreateUserTests.testCreateDuplicateUserReturnsError`  
+**Status:** ✅
+
+
+**UAPI3 — Register User Without Name**  
+
+**Steps:**
+* Send `POST /api/auth/register` with email + password, no name
+* Assert HTTP `403`
+* Assert `success == false`
+* Assert message: `"Email, password and name are required fields"`
+
+**Implemented in:** `CreateUserTests.testCreateUserWithoutNameReturnsError`  
+**Status:** ✅
+
+
+**UAPI4 — Register User Without Email**  
+
+**Steps:**
+* Send `POST /api/auth/register` with name + password, no email
+* Assert HTTP `403`
+* Assert `success == false`
+* Assert message: `"Email, password and name are required fields"`
+
+**Implemented in:** `CreateUserTests.testCreateUserWithoutEmailReturnsError`  
+**Status:** ✅
+
+
+**UAPI5 — Register User Without Password**  
+
+**Steps:**
+* Send `POST /api/auth/register` with name + email, no password
+* Assert HTTP `403`
+* Assert `success == false`
+* Assert message: `"Email, password and name are required fields"`
+
+**Implemented in:** `CreateUserTests.testCreateUserWithoutPasswordReturnsError`  
+**Status:** ✅
+
+***
+
+
+### **2. Authentication (Login) Suite**
+
+**AAPI1 — Login Existing User (Happy Path)**  
+
+**Steps:**
+* Create user via register API
+* Send `POST /api/auth/login` with valid credentials (`loginUserRequest`)
+* Assert HTTP `200`
+* Assert `success == true`
+* Assert returned `user.email` and `user.name` match created user
+* Assert `accessToken` and `refreshToken` are not null
+
+**Implemented in:** `LogInUserTests.testLoginValidUserIsSuccessful`  
+**Status:** ✅
+
+
+**AAPI2 — Login with Empty Email and Password**  
+
+**Steps:**
+* Send `POST /api/auth/login` with both fields empty
+* Assert HTTP `401`
+* Assert message: `"email or password are incorrect"`
+
+**Implemented in:** `LogInUserTests.testEmptyLoginReturnsError`  
+**Status:** ✅
+
+
+**AAPI3 — Login with Empty Password**  
+
+**Steps:**
+* Send `POST /api/auth/login` with valid email and empty password
+* Assert HTTP `401`
+* Assert message: `"email or password are incorrect"`
+
+**Implemented in:** `LogInUserTests.testNoPasswordLoginReturnsError`  
+**Status:** ✅
+
+
+**AAPI4 — Login with Empty Email**  
+
+**Steps:**
+* Send `POST /api/auth/login` with empty email and valid password
+* Assert HTTP `401`
+* Assert message: `"email or password are incorrect"`
+
+**Implemented in:** `LogInUserTests.testNoEmailLoginReturnsError`  
+**Status:** ✅
+
+
+**AAPI5 — Login with Wrong Non-Empty Password**  
+
+**Steps:**
+* Create user
+* Send `POST /api/auth/login` with correct email and wrong (non-empty) password
+* Assert HTTP `401`
+* Assert proper error message
+
+**Implemented in:** *Not implemented yet*  
+**Status:** ❌
+
+***
+
+
+### **3. User Profile / Update Suite**
+
+**UPDAPI1 — Update User Info with Authorization**  
+
+**Steps:**
+* Create user and obtain `accessToken`
+* Send `PATCH /api/auth/user` with new email and password (`updateUserRequestBody`) and bearer token
+* Assert HTTP `200`
+* Assert response `user.email` and `user.name` match updated values
+* Attempt login with updated credentials → expect HTTP `200` and `success == true`
+
+**Implemented in:** `UpdateUserInfoTests.testUpdateUserInfoWithAuthIsSuccessful`  
+**Status:** ✅
+
+
+**UPDAPI2 — Update User Info Without Authorization**  
+
+**Steps:**
+* Send `PATCH /api/auth/user` without token
+* Assert HTTP `401`
+* Assert `success == false`
+* Assert message: `"You should be authorised"`
+
+**Implemented in:** `UpdateUserInfoTests.testUpdateUserInfoWithoutAuthReturnsError`  
+**Status:** ✅
+
+
+**UPDAPI3 — Get Current User Profile with Authorization**  
+
+**Steps:**
+* Create user and obtain `accessToken`
+* Send `GET /api/auth/user` with token
+* Assert HTTP `200`
+* Assert returned user matches created user
+
+**Implemented in:** *Not implemented yet*  
+**Status:** ❌
+
+
+**UPDAPI4 — Get Current User Profile Without Authorization**  
+
+**Steps:**
+* Send `GET /api/auth/user` without token
+* Assert HTTP `401` (or expected code)
+* Assert error message indicates auth is required
+
+**Implemented in:** *Not implemented yet*  
+**Status:** ❌
+
+***
+
+
+### **4. Orders API Suite**
+
+**OAPI1 — Create Order Without Auth and Without Ingredients**  
+
+**Steps:**
+* Send `POST /api/orders` with empty body (no auth)
+* Assert HTTP `400`
+* Assert message: `"Ingredient ids must be provided"`
+
+**Implemented in:** `CreateOrderTests.testCreateEmptyOrderWithNoAuth`  
+**Status:** ✅
+
+
+**OAPI2 — Create Order Without Auth but With Ingredients (Guest Order)**  
+
+**Steps:**
+* Get valid ingredients JSON via `/api/ingredients` or helper
+* Send `POST /api/orders` with ingredients, no token
+* Assert HTTP `200`
+* Assert `success == true`
+
+**Implemented in:** `CreateOrderTests.testCreateOrderWithNoAuth`  
+**Status:** ✅
+
+
+**OAPI3 — Create Order With Auth and Without Ingredients**  
+
+**Steps:**
+* Create user and obtain token
+* Send `POST /api/orders` with empty ingredients body and token
+* Assert HTTP `400`
+* Assert message: `"Ingredient ids must be provided"`
+
+**Implemented in:** `CreateOrderTests.testCreateEmptyOrderWithAuth`  
+**Status:** ✅
+
+
+**OAPI4 — Create Order With Auth and With Ingredients**  
+
+**Steps:**
+* Create user and obtain token
+* Build ingredients JSON (e.g. via `getIngredients()`)
+* Send `POST /api/orders` with ingredients and token
+* Assert HTTP `200`
+* Assert `success == true`
+
+**Implemented in:** `CreateOrderTests.testCreateOrderWithAuth`  
+**Status:** ✅
+
+
+**OAPI5 — Order Response Contains Order Number**  
+
+**Steps:**
+* Create order (with or without auth, based on spec)
+* Assert HTTP `200`
+* Assert response contains non-null `order.number` (or equivalent field)
+
+**Implemented in:** *Not implemented yet (only `success` is checked)*  
+**Status:** ❌
+
+***
+
+### **5. User Orders Suite**
+
+**ORDAPI1 — Get Orders for Authorized User**  
+
+**Steps:**
+* Create user and obtain token
+* Create at least one order for this user
+* Send `GET /api/orders` (or user-specific endpoint) with token
+* Assert HTTP `200`
+* Assert `success == true`
+
+**Implemented in:** `GetUserOrdersTests.testGetOrdersOfAuthUserIsSuccessful`  
+**Status:** ✅
+
+
+**ORDAPI2 — Get Orders for Unauthorized User**  
+
+**Steps:**
+* Send `GET /api/orders` without token
+* Assert HTTP `401`
+* Assert message: `"You should be authorised"`
+
+**Implemented in:** `GetUserOrdersTests.testGetOrdersOfNoAuthUserReturnsError`  
+**Status:** ✅
+
+***
+
+
+### **6. Ingredients API Suite**
+
+**IAPI1 — Get Ingredients List (Happy Path)**  
+
+**Steps:**
+* Send `GET /api/ingredients`
+* Assert HTTP `200`
+* Assert `success == true`
+* Assert `data` array is not empty
+
+**Implemented in:** *Not implemented as dedicated test (used indirectly via `getIngredients()`)*  
+**Status:** 🟧
+
+
+**IAPI2 — Ingredients Response Schema Validation**  
+
+**Steps:**
+* Send `GET /api/ingredients`
+* Validate each element has required fields (`_id`, `name`, `type`, `price`)
+
+**Implemented in:** *Not implemented*  
+**Status:** ❌
+
+***
+
+
+### **7. Test Data & Cleanup Suite**
+
+**TDAPI1 — Create and Delete User in Tests**  
+
+**Steps:**
+* Create user in test using unique email
+* Use user in tests
+* Delete user in `@After` using stored `accessToken`
+
+**Implemented in:** `BaseTest.cleanUp()`  
+**Status:** ✅
+
+
+**TDAPI2 — Unique Test Data Per Run**  
+
+**Steps:**
+* Generate unique user data per run using `runId` and Faker
+* Ensure no collisions with previous runs
+
+**Implemented in:** `BaseTest` (`runId` + `Faker` userRequest)  
+**Status:** ✅
+
+
+**NEAPI1 — Invalid Token Format Handling**  
+
+**Steps:**
+* Call an authenticated endpoint (`/api/auth/user` or `/api/orders`) with malformed/garbage token
+* Assert HTTP `401`/`403`
+* Assert error message indicates invalid token
+
+**Implemented in:** *Not implemented yet*  
+**Status:** ❌
+
+
 
