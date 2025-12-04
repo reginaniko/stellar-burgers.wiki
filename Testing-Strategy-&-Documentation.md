@@ -91,7 +91,7 @@ Each test case has an ID (e.g., A1, O2, R1) and is mapped to specific user stori
 
 Selenium is intentionally not used to cover every corner case or variation – those are delegated to Cypress and API tests.
 
-Cross-Browser Scope {#cross-browser-scope}
+### Cross-Browser Scope 
 
 The following browsers are in scope:
 
@@ -101,48 +101,38 @@ The following browsers are in scope:
 
 What we validate with cross-browser runs:
 
-Successful execution of critical user flows
-
-Basic layout / element availability (buttons, inputs, modals)
-
-Clickability of key controls and navigation
+* Successful execution of critical user flows
+* Basic layout / element availability (buttons, inputs, modals)
+* Clickability of key controls and navigation
 
 What we do not target with Selenium:
 
-Pixel-perfect visual layouts
-
-Detailed responsive design checks
-
-Full accessibility audits
+* Pixel-perfect visual layouts
+* Detailed responsive design checks
+* Full accessibility audits
 
 Those concerns are either handled manually, via other tools, or considered out of scope for this project.
 
-Smoke & Regression Suites
+### Smoke & Regression Suites
 Selenium tests are grouped into two logical suites:
 
-Smoke Suite (fast, CI-friendly)
+**Smoke Suite (fast, CI-friendly): **
 
-Home page availability
+* Home page availability
+* Basic navigation
+* Core authentication flows (login / logout)
+* Sanity check for order placement
 
-Basic navigation
+**Regression Suite (broader coverage):**
 
-Core authentication flows (login / logout)
+* All smoke tests
+* Additional edge flows (negative login, protected routes)
+* Constructor and profile-related scenarios
 
-Sanity check for order placement
-
-Regression Suite (broader coverage)
-
-All smoke tests
-
-Additional edge flows (negative login, protected routes)
-
-Constructor and profile-related scenarios
-
-Execution strategy:
+**Execution strategy:**
 
 Smoke suite → runs on every pull request (Chrome)
 
 Regression suite → runs on a schedule or before releases (Chrome + selected cross-browser runs)
 
-This keeps the feedback loop fast while still providing realistic browser validation for the most important paths.
 
