@@ -67,7 +67,7 @@ These items are in progress or prioritized for the next development cycle:
 - Add error boundary + fallback UI tests
 
 
-## 🚀 Long-Term Vision (Future Enhancements)
+## Long-Term Vision (Future Enhancements)
 
 These items represent advanced or larger-scope improvements that strengthen long-term quality and scalability.
 
