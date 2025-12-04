@@ -1,218 +1,128 @@
+
+This document outlines **how Stellar Burgers is tested**, which tools are used at each layer, and how quality is ensured throughout development and CI/CD.  
+Detailed test cases live separately under **Test Cases**.
+
+---
+
 ## Testing Overview
 
-Testing is distributed across four layers:
+The testing approach follows modern QA engineering practices focused on:
 
-**Unit & Component Tests (Jest)**
-Validate UI logic, reducers, components, hooks, and utility functions.
+- Fast feedback from **unit & component tests**
+- Stable **E2E testing** with Cypress
+- Browser-level reliability with **Selenium**
+- Backend validation with **REST Assured**
+- Automated CI quality gates (coverage, reporting)
 
-**API Automation (REST Assured)**
-Ensures backend endpoints behave consistently and follow contract rules.
+Each layer serves a distinct purpose while avoiding duplication.
 
-**End-to-End Functional Tests (Cypress)**
-Covers full user flows using real API responses or fixtures for speed.
-
-**UI Cross-Browser Automation (Selenium WebDriver)**
-Validates critical flows and navigation across Chrome, Firefox, and Yandex.
-
+---
 
 ## Test Pyramid & Coverage
-1. Unit & Component Layer (Jest) — Broad & Fast:
 
-* Reducers & state logic
-* UI components
-* Hooks
-* Utility functions
+The project follows a balanced test pyramid:
 
-Purpose:
-Catch logic regressions early, keep UI behavior predictable, support refactoring.
+- **Bottom layer (Jest):** wide coverage of UI components, reducers, utilities  
+- **Middle layer (REST Assured):** API contract + behavior validation  
+- **Top layer (Cypress):** full workflow testing with mocks + real API where relevant  
+- **Cross-browser layer (Selenium):** critical-path UI flows only  
 
-2. API Layer (REST Assured) — Contract Reliability:
+This ensures fast execution, stability, and maintainability.
 
-* Endpoint correctness
-* Positive & negative flows
-* Auth scenarios
-* Schema validation
-
-Purpose:
-Guarantee backend stability and detect breaking API changes before UI is impacted.
-
-3. E2E Functional Layer (Cypress) — Main User Flows:
-
-* Full journeys such as login, registration, burger creation, order flow
-* Behavior with and without stubbing
-* Error states and edge cases
-
-Purpose:
-Validate the system end-to-end with quick feedback and stable mocks.
-
-4. UI Cross-Browser Layer (Selenium) — Critical UX & Compatibility
-
-* Smoke & critical-path interactions
-* Cross-browser behavior
-* Navigation, modals, protected routes
-* Core flows only (kept intentionally small)
-
-Purpose:
-Verify that essential functionality works consistently in real browsers.
+---
 
 ## UI Automation (Selenium)
 
-Selenium is used in this project to validate critical user flows in real browsers and to catch issues that unit, API, or headless E2E tests might miss.
+Selenium WebDriver is used for **critical-path UI validation** and **cross-browser checks**.
 
-* Selenium is implemented using:
-* Java + Selenium WebDriver
-* JUnit
-* Maven
-* Page Object Model (POM)
-* Allure reports for execution visibility
+Focus areas:
 
-All test cases are documented in detail on the dedicated page:
-[UI Test Cases (Selenium)](/reginaniko/stellar-burgers/wiki/UI-Test-Cases)
+- Smoke checks (page rendering, navigation)
+- Basic user flows (auth, profile, routing)
+- Critical burger constructor and order flows
+- Chrome + Firefox coverage
 
-### Selenium Test Cases
+Selenium is intentionally small, complementing broader Cypress coverage.
 
-The Selenium suite focuses on:
+---
 
-* Authentication flows
-* Sign up / login from multiple entry points
-* Logout
-* Negative login scenarios
-* Critical burger constructor behavior
-* Adding ingredients (bun, sauces, mains)
-* Basic validation before placing an order
-* Order placement
-* Guest user redirected to login
-* Authenticated user successfully placing an order
-* Profile & routing
-* Access control for protected routes
-* Viewing / editing basic profile data
+## E2E Tests (Cypress)
 
-Each test case has an ID (e.g., A1, O2, R1) and is mapped to specific user stories and flows in the UI Test Cases page.
+Cypress is used for **all primary interactive flows**:
 
-Selenium is intentionally not used to cover every corner case or variation – those are delegated to Cypress and API tests.
+- Constructor behavior (add/remove/reorder ingredients)
+- Modal windows
+- Auth flows (mocked or real)
+- Order creation scenarios
+- Error handling via `cy.intercept()`
+- Fixture-driven stable test data
 
-### Cross-Browser Scope 
+Most UI functional coverage lives here, where execution is fastest and most reliable.
 
-The following browsers are in scope:
+---
 
-* Chrome (primary)
-* Firefox
-* Yandex Browser
+## API Tests (REST Assured)
 
-What we validate with cross-browser runs:
+REST Assured validates backend correctness independently of the UI:
 
-* Successful execution of critical user flows
-* Basic layout / element availability (buttons, inputs, modals)
-* Clickability of key controls and navigation
+- Registration, login, profile update
+- User orders
+- Order creation (auth vs no-auth)
+- Negative validation (missing fields, invalid credentials)
+- Test data isolation and cleanup per run
 
-What we do not target with Selenium:
+API tests double as integration and contract checks.
 
-* Pixel-perfect visual layouts
-* Detailed responsive design checks
-* Full accessibility audits
+---
 
-Those concerns are either handled manually, via other tools, or considered out of scope for this project.
+## Unit & Component Tests (Jest)
 
-### Smoke & Regression Suites
-Selenium tests are grouped into two logical suites:
+Jest provides breadth across frontend logic:
 
-**Smoke Suite (fast, CI-friendly):**
+- Reducers  
+- UI components  
+- Utility functions  
+- Hooks  
 
-* Home page availability
-* Basic navigation
-* Core authentication flows (login / logout)
-* Sanity check for order placement
+These tests support refactoring and catch regressions early.
 
-**Regression Suite (broader coverage):**
+---
 
-* All smoke tests
-* Additional edge flows (negative login, protected routes)
-* Constructor and profile-related scenarios
+## Test Data Strategy
 
-**Execution strategy:**
+All automated tests use **unique, isolated test data**:
 
-Smoke suite → runs on every pull request (Chrome)
+- Randomized Faker values  
+- Per-test-run unique IDs  
+- Automatic test-user cleanup after execution  
+- Cypress fixtures for predictable UI behavior  
+- Stubbing strategies for unreliable services
 
-Regression suite → runs on a schedule or before releases (Chrome + selected cross-browser runs)
+This ensures tests remain deterministic and environment-independent.
 
+---
 
-E2E Tests (Cypress)
+## Environments & Configuration
 
-Cypress is used to validate full end-to-end user flows in a fast, reliable, and developer-friendly environment.
-While Selenium focuses on critical cross-browser coverage, Cypress provides broader functional coverage using both real API calls and controlled mocks.
+The test stack supports:
 
-Cypress Test Cases
+- **Local development**  
+- **CI environment** via GitHub Actions  
+- Automatic base URL switching  
+- Environment variables for tokens & secrets  
+- Fixture-based fallback for unstable endpoints  
 
-Cypress covers the following main areas:
+---
 
-Home page rendering
+## Quality Gates & Release Readiness
 
-Constructor sections (buns, mains, sauces)
+Quality is enforced through:
 
-Basic navigation
+- Required CI workflows (unit + E2E + API)  
+- Coverage thresholds  
+- Allure reporting  
+- Status checks for pull requests  
+- Blocking merges on failing tests  
+- Manual smoke validation in cross-browser Selenium  
 
-Ingredient modal
-
-Opening by clicking an ingredient card
-
-Closing via “X” button or overlay
-
-Burger constructor interactions
-
-Adding bun, mains, sauces
-
-Removing ingredients
-
-Total price recalculation
-
-Order placement flows
-
-Using real API or fixture responses
-
-Handling authenticated vs guest scenarios
-
-Authentication flows
-
-Login and registration (where appropriate)
-
-Session persistence and redirects
-
-Full test case list:
-/reginaniko/stellar-burgers/wiki/Cypress-Test-Cases
-
-Mocking & Intercepts
-
-Cypress uses cy.intercept() to stabilize and speed up tests:
-
-Mocking ingredients data
-Ensures consistency and isolates UI behavior.
-
-Stubbing user sessions
-Allows tests to run without performing login every time.
-
-Controlling responses for order creation
-Useful for testing error states and unusual conditions.
-
-This approach reduces flakiness and enables testing scenarios that are hard to reproduce with real API calls.
-
-Fixtures & Test Data
-
-Fixtures provide predictable test inputs:
-
-Ingredients list
-
-Authenticated user profile
-
-Order responses (success & failure)
-
-Benefits:
-
-Faster execution
-
-Repeatable outcomes
-
-Easier debugging
-
-Better separation of FE tests from backend instability
-
-Cypress tests may run with real API calls during final regression, but daily CI typically uses fixtures for speed and reliability.
+This guarantees consistent, verifiable quality across releases.
