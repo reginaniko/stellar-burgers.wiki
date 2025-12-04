@@ -55,7 +55,7 @@ Validate the system end-to-end with quick feedback and stable mocks.
 Purpose:
 Verify that essential functionality works consistently in real browsers.
 
-## UI Automation (Selenium) {#ui-automation-selenium}
+## UI Automation (Selenium)
 
 Selenium is used in this project to validate critical user flows in real browsers and to catch issues that unit, API, or headless E2E tests might miss.
 
