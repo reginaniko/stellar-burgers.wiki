@@ -1,13 +1,5 @@
 # Navigation
 
-## [[Architecture Overview]]
-<ul>
-  <li><a href="/reginaniko/stellar-burgers/wiki/Architecture-Overview#tech-stack">Tech Stack</a></li>
-  <li><a href="/reginaniko/stellar-burgers/wiki/Architecture-Overview#folder-structure">Folder Structure</a></li>
-  <li><a href="/reginaniko/stellar-burgers/wiki/Architecture-Overview#state-management">State Management</a></li>
-  <li><a href="/reginaniko/stellar-burgers/wiki/Architecture-Overview#build--deploy-setup">Build &amp; Deploy Setup</a></li>
-</ul>
-
 ## [[Testing Strategy & Documentation]]
 <ul> 
 <li><a href="/reginaniko/stellar-burgers/wiki/Testing-Strategy-&-Documentation#testing-overview">Testing Overview</a></li>
@@ -58,7 +50,17 @@
 </ul>
 
 ## [[Project Roadmap]]
-  - Planned features
-  - Automation expansion
-  - Refactoring areas
-  - Future improvements
+<ul>
+  <li><a href="/reginaniko/stellar-burgers/wiki/Architecture-Overview#tech-stack">Tech Stack</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/Architecture-Overview#folder-structure">Folder Structure</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/Architecture-Overview#state-management">State Management</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/Architecture-Overview#build--deploy-setup">Build &amp; Deploy Setup</a></li>
+</ul>
+
+## [[Architecture Overview]]
+<ul>
+  <li><a href="/reginaniko/stellar-burgers/wiki/Architecture-Overview#tech-stack">Tech Stack</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/Architecture-Overview#folder-structure">Folder Structure</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/Architecture-Overview#state-management">State Management</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/Architecture-Overview#build--deploy-setup">Build &amp; Deploy Setup</a></li>
+</ul>
