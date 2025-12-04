@@ -116,7 +116,7 @@ Those concerns are either handled manually, via other tools, or considered out o
 ### Smoke & Regression Suites
 Selenium tests are grouped into two logical suites:
 
-**Smoke Suite (fast, CI-friendly): **
+**Smoke Suite (fast, CI-friendly):**
 
 * Home page availability
 * Basic navigation
