@@ -32,16 +32,16 @@
 ## [[CI/CD Pipeline & Reporting]]
 <ul>
   <li><a href="/reginaniko/stellar-burgers/wiki/CI/CD-Pipeline-&-Reporting#Overview">Overview</a></li>
-  <li><a href="/reginaniko/stellar-burgers/wiki/CD-Pipeline-&-Reporting#Workflows">Workflows</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/CI/CD-Pipeline-&-Reporting#Workflows">Workflows</a></li>
 <ul>
-  <li><a href="/reginaniko/stellar-burgers/wiki/CD-Pipeline-&-Reporting#Unit-Tests-&-Coverage-Jest">Unit Tests & Coverage (Jest)</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/CI/CD-Pipeline-&-Reporting#Unit-Tests-&-Coverage-Jest">Unit Tests & Coverage (Jest)</a></li>
   <li><a href="/reginaniko/stellar-burgers/wiki/Test-Cases#E2E-Test-Cases-Cypress">E2E Test Cases (Cypress)</a></li>
   <li><a href="/reginaniko/stellar-burgers/wiki/Test-Cases#API-Test-Cases-REST-Assured">API Test Cases (REST Assured)</a></li>
 </ul>
-  <li><a href="/reginaniko/stellar-burgers/wiki/CD-Pipeline-&-Reporting#Branching-&-Status-Checks">Branching & Status Checks</a></li>
-  <li><a href="/reginaniko/stellar-burgers/wiki/CD-Pipeline-&-Reporting#Artifact-Management">Artifact Management</a></li>
-  <li><a href="/reginaniko/stellar-burgers/wiki/CD-Pipeline-&-Reporting#Release-Readiness">Release Readiness</a></li>
-  <li><a href="/reginaniko/stellar-burgers/wiki/CD-Pipeline-&-Reporting#Summary">Summary</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/CI/CD-Pipeline-&-Reporting#Branching-&-Status-Checks">Branching & Status Checks</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/CI/CD-Pipeline-&-Reporting#Artifact-Management">Artifact Management</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/CI/CD-Pipeline-&-Reporting#Release-Readiness">Release Readiness</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/CI/CD-Pipeline-&-Reporting#Summary">Summary</a></li>
 </ul>
 
 ## [[Development Workflow & Conventions]]
