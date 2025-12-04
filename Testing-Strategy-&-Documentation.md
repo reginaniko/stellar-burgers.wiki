@@ -136,3 +136,83 @@ Smoke suite → runs on every pull request (Chrome)
 Regression suite → runs on a schedule or before releases (Chrome + selected cross-browser runs)
 
 
+E2E Tests (Cypress)
+
+Cypress is used to validate full end-to-end user flows in a fast, reliable, and developer-friendly environment.
+While Selenium focuses on critical cross-browser coverage, Cypress provides broader functional coverage using both real API calls and controlled mocks.
+
+Cypress Test Cases
+
+Cypress covers the following main areas:
+
+Home page rendering
+
+Constructor sections (buns, mains, sauces)
+
+Basic navigation
+
+Ingredient modal
+
+Opening by clicking an ingredient card
+
+Closing via “X” button or overlay
+
+Burger constructor interactions
+
+Adding bun, mains, sauces
+
+Removing ingredients
+
+Total price recalculation
+
+Order placement flows
+
+Using real API or fixture responses
+
+Handling authenticated vs guest scenarios
+
+Authentication flows
+
+Login and registration (where appropriate)
+
+Session persistence and redirects
+
+Full test case list:
+/reginaniko/stellar-burgers/wiki/Cypress-Test-Cases
+
+Mocking & Intercepts
+
+Cypress uses cy.intercept() to stabilize and speed up tests:
+
+Mocking ingredients data
+Ensures consistency and isolates UI behavior.
+
+Stubbing user sessions
+Allows tests to run without performing login every time.
+
+Controlling responses for order creation
+Useful for testing error states and unusual conditions.
+
+This approach reduces flakiness and enables testing scenarios that are hard to reproduce with real API calls.
+
+Fixtures & Test Data
+
+Fixtures provide predictable test inputs:
+
+Ingredients list
+
+Authenticated user profile
+
+Order responses (success & failure)
+
+Benefits:
+
+Faster execution
+
+Repeatable outcomes
+
+Easier debugging
+
+Better separation of FE tests from backend instability
+
+Cypress tests may run with real API calls during final regression, but daily CI typically uses fixtures for speed and reliability.
