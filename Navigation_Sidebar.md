@@ -35,8 +35,10 @@
   <li><a href="/reginaniko/stellar-burgers/wiki/CI-CD-Pipeline-&-Reporting#Workflows">Workflows</a></li>
 <ul>
   <li><a href="/reginaniko/stellar-burgers/wiki/CI-CD-Pipeline-&-Reporting#Unit-Tests-&-Coverage-Jest">Unit Tests & Coverage (Jest)</a></li>
-  <li><a href="/reginaniko/stellar-burgers/wiki/Test-Cases#E2E-Test-Cases-Cypress">E2E Test Cases (Cypress)</a></li>
-  <li><a href="/reginaniko/stellar-burgers/wiki/Test-Cases#API-Test-Cases-REST-Assured">API Test Cases (REST Assured)</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/CI-CD-Pipeline-&-Reporting#2-e2e-tests-cypress">E2E Test Cases (Cypress)</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/CI-CD-Pipeline-&-Reporting#3-api-tests-rest-assured">API Test Cases (REST Assured)</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/CI-CD-Pipeline-&-Reporting#4-allure-reporting">Allure Reporting</a></li>
+  <li><a href="/reginaniko/stellar-burgers/wiki/CI-CD-Pipeline-&-Reporting#5-frontend-deployment-github-pages">Frontend Deployment (GitHub Pages)</a></li>
 </ul>
   <li><a href="/reginaniko/stellar-burgers/wiki/CI-CD-Pipeline-&-Reporting#Branching-&-Status-Checks">Branching & Status Checks</a></li>
   <li><a href="/reginaniko/stellar-burgers/wiki/CI-CD-Pipeline-&-Reporting#Artifact-Management">Artifact Management</a></li>
